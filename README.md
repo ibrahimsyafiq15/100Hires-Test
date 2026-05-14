@@ -1,56 +1,57 @@
 # AI Toolchain Setup & Portfolio Initialization
 
-This repository documents the setup of an AI-assisted development environment and the initialization of a portfolio-ready Git workflow. It is prepared as part of a technical assessment demonstrating practical familiarity with modern AI tooling, version control, and self-directed problem solving when official instructions diverge from current product behavior.
+I’m using this repository as a personal log of how I set up an AI-assisted development environment and initialized a portfolio-ready Git workflow. I prepared it for a **100Hires** technical assessment so I could show how I work with modern AI tooling, version control, and how I troubleshoot when written instructions don’t quite match what I see in the product.
 
 ---
 
-## Tools Installed
+## Tools I installed
 
-| Tool | Role in this workflow |
-|------|------------------------|
-| **Cursor IDE** | Primary editor and AI-assisted development environment (codebase context, chat, agent/composer workflows). |
-| **Claude** | Large language model integrated **natively** into Cursor (configured via **Settings → Models**), used for reasoning, refactoring, and documentation tasks. |
-| **Codex** | Model family available within Cursor’s model configuration for code generation and assistance alongside other providers. |
+These are the tools I chose to demonstrate in my toolchain:
 
----
-
-## Steps Completed
-
-1. **Installed Cursor IDE** from the official source to ensure authentic builds, updates, and security posture.
-2. **Configured AI models within Cursor settings**, including provider/model selection and preferences aligned with the assessment requirements.
-3. **Initialized a local Git repository** and **connected it to GitHub** for remote backup, collaboration, and submission of assessment artifacts.
-4. **Explored Claude and Codex integration** through Cursor’s built-in model routing, chat, and composer-style workflows rather than legacy extension-only assumptions.
+| Tool | How I’m using it |
+|------|------------------|
+| **Cursor IDE** | My main editor and AI-assisted dev environment—codebase context, chat, and composer/agent-style workflows. |
+| **Claude** | I access Claude **inside Cursor’s core** (I configured it under **Settings → Models**), not as a bolt-on I had to hunt for separately. I use it for reasoning, refactoring, and writing or tightening documentation. |
+| **Codex** | I explored Codex as part of Cursor’s **model configuration**—another option alongside other providers for code generation and pair-programming style help. |
 
 ---
 
-## Challenges & Solutions
+## Steps I completed
 
-### Issue
+1. **I installed Cursor IDE** from the official source. I wanted a legitimate build with normal updates and a clear trust path for the binary I’m running daily.
+2. **I configured AI models in Cursor’s settings**—picking providers/models and preferences so my environment matched what the assessment asked me to demonstrate.
+3. **I initialized a local Git repository** and **connected it to GitHub** so I had remote backup, a clean link to submit, and a place I could iterate without losing work on one machine.
+4. **I explored how Claude and Codex actually show up in Cursor**—through the built-in model routing, chat, and composer-style flows—rather than assuming everything had to arrive as a classic marketplace extension.
 
-The assessment materials directed searching the **Extensions** marketplace for **“Claude Code”** and **“Codex”** as if they were conventional, installable VS Code–style extensions. In practice, **those entries did not appear** as discrete, plug-and-play marketplace extensions matching those exact names and expectations.
+---
 
-### Research & Solution
+## Challenges & solutions
 
-- **Claude in Cursor**  
-  Current Cursor versions expose Claude **as a first-class model option in the core product** (typically under **Settings → Cursor Settings → Models**), not as a separate “Claude extension” required for basic use. This explains why a marketplace-only search can return no obvious match while Claude remains fully usable inside the IDE.
+### What I ran into
 
-- **“Claude Code” vs. day-to-day IDE usage**  
-  Where documentation or hiring materials refer to “Claude Code,” that naming often maps to **CLI-oriented or agent-style coding workflows** (for example, terminal-based tools or Cursor’s **Composer / Agent** surfaces) rather than a single marketplace SKU. The practical resolution was to **align the assessment goal** (AI pair programming) with **Cursor’s supported integration paths**: model selection in settings, in-editor chat, and composer/agent features.
+The instructions I received pointed me toward the **Extensions** marketplace and suggested I search for things like **“Claude Code”** and **“Codex”** as if they were standard, installable VS Code–style extensions.
 
-- **Codex**  
-  Similarly, **Codex** is treated as a **model capability inside Cursor’s model ecosystem**, not necessarily a standalone extension with a fixed marketplace title. Configuration and availability follow Cursor’s current provider and subscription model rather than a one-size-fits-all extension install step.
+### What I did about it
 
-**Takeaway:** When instructions lag the shipping product, the reliable approach is to verify **where the vendor actually surfaces the capability** (models panel, built-in agents, CLI) instead of assuming the documentation’s extension names are canonical.
+When I searched for **“Claude Code”** in the extensions marketplace, I noticed it **wasn’t appearing** the way I expected—no obvious, plug-and-play listing that matched the wording in the brief. I hit a similar mismatch when I went looking for **“Codex”** as a discrete extension with a neat one-click install story.
+
+After some research, I realized **Claude is now integrated natively into Cursor** (for me, that surfaced most clearly under **Settings → Cursor Settings → Models**). That explained the gap: I could still use Claude heavily inside the IDE even though my marketplace search wasn’t handing me a tidy “Claude” extension package.
+
+For **“Claude Code”** specifically, I read around and connected the dots: a lot of what people label “Claude Code” maps to **CLI workflows or agent-style coding** (terminal tools, or Cursor’s **Composer / Agent** experiences) rather than a single marketplace SKU. So I stopped treating “find the extension” as the only success path and instead **validated the outcome I cared about**—reliable AI pair programming—through the surfaces Cursor actually supports: model selection, in-editor chat, and composer/agent features.
+
+For **Codex**, I landed on the same mental model: I treat it as a **capability inside Cursor’s model ecosystem**, wired through settings and availability rules, not necessarily something I install like a traditional extension with a fixed store title. Once I reframed it that way, configuration felt predictable again.
+
+**My takeaway:** when documentation lags the shipping product, I get the fastest progress by checking **where the vendor exposes the feature today** (models panel, agents, CLI) instead of treating older extension names as the source of truth.
 
 ### Reflection
 
-AI toolchains change quickly: naming, packaging (extension vs. native), and default entry points shift between releases. **Self-led research**—reading current release notes, settings UI, and official docs—reduces friction and produces defensible documentation for stakeholders (including hiring teams) who may be working from slightly outdated playbooks. Treating discrepancies as **expected integration work** rather than blockers is part of operating effectively in this space.
+I’m finding that **self-led research** matters more every month in this space. Release cadences are fast, names change, and “extension vs. native” packaging shifts. When I hit a mismatch, I default to current UI paths, release notes, and official docs—then I write down what I learned, which is exactly what I’m doing here. I’d rather own the discrepancy transparently than pretend the playbook was perfect; that’s how I stay productive when the toolchain keeps evolving.
 
 ---
 
-## Repository Usage
+## Cloning this repo
 
-Clone this repository and open it in Cursor to reproduce the documented environment:
+I connected this project to GitHub; below is the exact clone sequence I used (and what I’d use again on a fresh machine):
 
 ```bash
 git clone https://github.com/ibrahimsyafiq15/100Hires-Test.git
@@ -59,6 +60,6 @@ cd 100Hires-Test
 
 ---
 
-## Author
+## About this log
 
-Prepared for the **100Hires** technical assessment: AI toolchain setup, Git/GitHub initialization, and transparent documentation of integration findings.
+I prepared this README for the **100Hires** technical assessment: it’s my record of toolchain setup, Git/GitHub initialization, and how I proactively worked through the extension-vs-native integration mismatch I hit along the way.
